@@ -8,7 +8,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "hubmap_ontology_celltype_v")
+@Table(name = "hubmap_ontology_celltype")
 public class HubmapOntologyCellType implements Serializable{
 
     @Id
