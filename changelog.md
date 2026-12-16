@@ -1,7 +1,8 @@
 # Changelog
 
-## Release 3.6 (unreleased)
+## Release 3.6 
 Brief Summary:
+- Refactor Cell Type Hierarchy
 
 ---
 
